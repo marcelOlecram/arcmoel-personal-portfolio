@@ -2,7 +2,7 @@
 
 ## Project
 
-Astro 4.x personal portfolio / CV site, deployed to GitHub Pages at `https://marcelOlecram.github.io/arcmoel-personal-portfolio/`.
+Astro 7.x personal portfolio / CV site, deployed to GitHub Pages at `https://marcelOlecram.github.io/arcmoel-personal-portfolio/`.
 
 ## Commands
 
@@ -36,7 +36,7 @@ There are **two separate CV data sources**:
 1. `src/cv.json` — root-level JSON Resume file (legacy/reference data)
 2. `src/content/cv/{en,es}/cv.json` — localized content collection data used by pages at runtime
 
-If editing CV content, prefer the content collection files under `src/content/cv/`. The Zod schema enforcing the shape is in `src/content/config.ts`.
+If editing CV content, prefer the content collection files under `src/content/cv/`. The Zod schema enforcing the shape is in `src/content.config.ts`.
 
 ## Build & Deploy
 
