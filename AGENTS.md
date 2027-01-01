@@ -4,6 +4,38 @@
 
 Astro 7.x personal portfolio / CV site, deployed to GitHub Pages at `https://marcelOlecram.github.io/arcmoel-personal-portfolio/`.
 
+## Documentation layout (mandatory)
+
+```
+docs/
+  ###-SPEC-<name>/           one folder per spec (module or delta), e.g. 004-SPEC-mute-toggles/
+    spec.md                  the spec
+    plan.md                  implementation plan, created when the spec is planned
+    todo.md                  task checklist, created with the plan
+```
+
+- **Every new Markdown file goes inside `docs/`.** No `.md` files at the repo root
+  except `AGENTS.md` (and `CLAUDE.md` if one is added), because agent tools only find those at the root.
+- **New spec:**
+  - Create `docs/###-SPEC-<name>/spec.md`.
+  - `###` is the next free three-digit number, zero-padded and never reused or renumbered.
+  - `<name>` is the kebab-case module id or change slug.
+  - Add the new spec to the map in `docs/SPEC.md`.
+- **Planning a spec:** write its `plan.md` and `todo.md` **in that spec's folder**. There is no
+  shared `tasks/` directory. This overrides any skill default that says `tasks/plan.md` / `tasks/todo.md`.
+- Other docs (ADRs, notes, research) also go under `docs/`, e.g. `docs/adr/0001-<title>.md`.
+
+## Spec workflow
+
+- **Do only what the spec says.** If something isn't in the module's Requirements, it's out of
+  scope. Put new ideas in that spec's "Out of Scope (Deferred)" section. Don't implement them.
+- **Workflow is gated:** Spec → Plan → Tasks → Implement, and the user approves each step
+  before the next one starts. Don't write a plan and code in the same turn.
+- **Spec changes:** if a design decision changes, update the spec first, then the code. If a
+  module has already shipped, write a delta spec in a new numbered folder
+  (`docs/###-SPEC-<change-slug>/spec.md`) instead of editing the original. After the change
+  ships, fold it back into the original spec and set the delta's status to `Status: implemented`.
+
 ## Commands
 
 ```sh
