@@ -7,13 +7,13 @@ Astro 7.x personal portfolio / CV site, deployed to GitHub Pages at `https://mar
 ## Commands
 
 ```sh
-npm install          # install deps
-npm run dev          # dev server at localhost:4321
-npm run build        # astro check && astro build (typecheck runs first)
-npm run preview      # preview built site locally
+pnpm install         # install deps (pnpm only; pnpm-lock.yaml is the lockfile)
+pnpm dev             # dev server at localhost:4321
+pnpm build           # astro check && astro build (typecheck runs first)
+pnpm preview         # preview built site locally
 ```
 
-There are **no test, lint, or formatter** scripts configured. `npm run build` is the only verification step — it runs `astro check` (TypeScript) before the build.
+There are **no test, lint, or formatter** scripts configured. `pnpm build` is the only verification step — it runs `astro check` (TypeScript) before the build.
 
 ## i18n
 
@@ -41,7 +41,7 @@ If editing CV content, prefer the content collection files under `src/content/cv
 ## Build & Deploy
 
 - Push to `master` branch triggers GitHub Actions → deploys to GitHub Pages
-- Uses `withastro/action@v3` (auto-detects npm and Node 20)
+- Uses `withastro/action@v3` (auto-detects pnpm from the lockfile and Node 20)
 - Site base path: `/arcmoel-personal-portfolio` (set in `astro.config.mjs`)
 
 ## Structure

@@ -2,6 +2,17 @@ allowBuilds:
   esbuild: true
   sharp: true
 minimumReleaseAgeExclude:
-  - '@astrojs/internal-helpers@0.10.3'
+  - '@astrojs/internal-helpers@0.10.3 || 0.14.2'
   - '@astrojs/markdown-satteri@0.3.6'
-  - astro@7.2.3
+  - astro@7.2.3 || 7.5.8
+  - '@astrojs/runtime@0.1.9'
+  - '@astrojs/vite-plugin-astro@0.1.10'
+overrides:
+  tar: ^8.2.1
+  undici: ^8.12.2
+  fast-uri: ^3.1.9
+  svgo: ^3.3.5
+  css-what: ^8.1.0
+  parse5: ^8.1.1
+  semver: ^7.8.6
+  source-map-js: ^1.2.2
