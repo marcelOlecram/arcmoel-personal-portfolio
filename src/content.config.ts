@@ -23,7 +23,7 @@ const cvCollection = defineCollection({
         network: z.string(),
         username: z.string(),
         url: z.string()
-      }))  
+      }))
     }),
     work: z.array(z.object({
       name: z.string(),
@@ -58,20 +58,20 @@ const cvCollection = defineCollection({
       date: z.string(),
       awarder: z.string(),
       summary: z.string()
-    })),
+    })).default([]),
     certificates: z.array(z.object({
       name: z.string(),
       date: z.string(),
       issuer: z.string(),
       url: z.string()
-    })),
+    })).default([]),
     publications: z.array(z.object({
       name: z.string(),
       publisher: z.string(),
       releaseDate: z.string(),
       url: z.string(),
       summary: z.string()
-    })),
+    })).default([]),
     skills: z.array(z.object({
       name: z.string(),
       level: z.string(),
@@ -87,7 +87,7 @@ const cvCollection = defineCollection({
     references: z.array(z.object({
       name: z.string(),
       reference: z.string()
-    })),
+    })).default([]),
     projects: z.array(z.object({
       name: z.string(),
       description: z.string(),
@@ -95,7 +95,7 @@ const cvCollection = defineCollection({
       startDate: z.string(),
       endDate: z.string().nullable(),
       url: z.string().nullable()
-    }))
+    })).default([])
   })
 });
 
