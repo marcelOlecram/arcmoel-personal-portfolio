@@ -34,7 +34,7 @@
             "url": "https://www.viridian.cc/",
             "startDate": "2018-08-01",
             "endDate": null,
-            "summary": "Viridian is a software company focused on developing online banking systems aimed to bank's end users. I started working with basic CRUD restAPI interfaces, as the project grow and the solution finally deployed, i was tasked with some bank workflows suchs as bank transfers, QR transfers, batchpayemnts and onboarding processes from the early desgin to the actual implementation of those",
+            "summary": "Viridian is a software company focused on developing online banking systems aimed to bank's end users. I started working with basic CRUD restAPI interfaces, as the project grow and the solution finally deployed, i was tasked with some bank workflows such as bank transfers, QR transfers, batchpayments and onboarding processes from the early design to the actual implementation of those",
             "highlights": [
                 "Responsible of onboarding module which allows new clients to join the platform, which handled between 3000 and 5000 monthly new customers",
                 "In charge of batchpayments module which usually handle payroll payments from companies to employees",
@@ -52,7 +52,7 @@
             "url": null,
             "startDate": "2020",
             "endDate": "2021",
-            "summary": "\"Save the children\" is a small educational mobile videogame aimed to younger audiences developed for the \"Save the Childen ONG\". The game focused on teaching child rights through several minigames. I joined mid development and  was tasked from developing gameplay mechanics and UI workflows to some minigames",
+            "summary": "\"Save the children\" is a small educational mobile videogame aimed to younger audiences developed for the \"Save the Children ONG\". The game focused on teaching child rights through several minigames. I joined mid development and  was tasked from developing gameplay mechanics and UI workflows to some minigames",
             "highlights": [
                 "Developed several minigames teaching child rights"
             ]
@@ -65,7 +65,7 @@
             "endDate": "2018",
             "summary": "\"El Guardian\" is a small interactive VR mobile game developed for the Samsung Gear VR headset, for the \"Ministerio of Medio Ambiente y Agua\" Displayed at the \"22º Feria del Libro\" in La Paz, Bolivia. I worked on gameplay mechanics such as handling user input through the headset",
             "highlights": [
-                "Worked on input handling thorugh the headset's accelerometer"
+                "Worked on input handling through the headset's accelerometer"
             ]
         },
         {
@@ -91,7 +91,7 @@
             ]
         },
         {
-            "name": "UMSA - Higher Univerity of San Andrés",
+            "name": "UMSA - Higher University of San Andrés",
             "position": "Teaching Assistant",
             "url": null,
             "startDate": "2015",
@@ -118,7 +118,7 @@
         {
             "institution": "University of Colorado, Colorado Springs",
             "url": "https://institution.com/",
-            "area": "Coursera - Beggining Game Programming C#",
+            "area": "Coursera - Beginning Game Programming C#",
             "studyType": "MOOC",
             "startDateX": "2015",
             "endDateX": "2015",
@@ -134,31 +134,6 @@
             "endDateX": "2011",
             "score": null,
             "courses": []
-        }
-    ],
-    "awards": [
-        {
-            "title": "Award",
-            "date": "2014-11-01",
-            "awarder": "Company",
-            "summary": "There is no spoon."
-        }
-    ],
-    "certificates": [
-        {
-            "name": "Certificate",
-            "date": "2021-11-07",
-            "issuer": "Company",
-            "url": "https://certificate.com"
-        }
-    ],
-    "publications": [
-        {
-            "name": "Publication",
-            "publisher": "Company",
-            "releaseDate": "2014-10-01",
-            "url": "https://publication.com",
-            "summary": "Description…"
         }
     ],
     "skills": [
@@ -208,7 +183,7 @@
                 "Adaptability",
                 "Time management",
                 "Punctuality",
-                "Trusthworthiness"
+                "Trustworthiness"
             ]
         }
     ],
@@ -230,44 +205,6 @@
         {
             "name": "Drawing and Digital art",
             "keywords": []
-        }
-    ],
-    "references": [
-        {
-            "name": "Jane Doe",
-            "reference": "Reference…"
-        }
-    ],
-    "projects": [
-        {
-            "name": "Project",
-            "startDate": "2019-01-01",
-            "endDate": "2021-01-01",
-            "description": "Description...",
-            "highlights": [
-                "Won award at AIHacks 2016"
-            ],
-            "url": "https://project.com/"
-        },
-        {
-            "name": "Project",
-            "startDate": "2019-01-01",
-            "endDate": "2021-01-01",
-            "description": "Description...",
-            "highlights": [
-                "Won award at AIHacks 2016"
-            ],
-            "url": "https://project.com/"
-        },
-        {
-            "name": "Project",
-            "startDate": "2019-01-01",
-            "endDate": "2021-01-01",
-            "description": "Description...",
-            "highlights": [
-                "Won award at AIHacks 2016"
-            ],
-            "url": "https://project.com/"
         }
     ]
 }
